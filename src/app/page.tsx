@@ -10,15 +10,27 @@ import { Metadata } from "next";
 export default function Home() {
   return (
     
-    <div className="bg-blue-500 h-screen justify-center">
-
+    <div  className=" h-screen justify-center ">
+      
       <div>
         <Navbar></Navbar>
       </div>
 
-      <div id="welcome" className="text-center mx-auto my-auto pt-78 items-center ">
-        <p>bem vindo!</p>
+      <div>
+        <div id="welcome" className="text-center mx-auto my-auto pt-78 items-center">
+          <p>bem vindo!</p>
+        </div>
       </div>
+
+      <Image
+        src="/aero.png"
+        alt="Descrição do fundo"
+        fill
+        priority // Use se a imagem estiver no topo da página
+        className="object-cover object-center -z-10"
+      />
+
+      
 
 
     </div>

@@ -1,6 +1,7 @@
 
 import { Metadata } from "next";
 import Navbar from "@/src/components/navbar";
+import Image from "next/image";
 
   export const metadata: Metadata = {
     title: "Playlist | Jovic Sousa",
@@ -11,13 +12,25 @@ export default function Playlist() {
 
     return (
 
-        <div>
+        <div className="h-screen justify-center mx-auto my-auto enter ">
+
+        <Image
+                src="/aero.png"
+                alt="Descrição do fundo"
+                fill
+                priority // Use se a imagem estiver no topo da página
+                className="object-cover object-center -z-10"
+              />
 
         <div>
           <Navbar></Navbar>
         </div>
 
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus culpa natus obcaecati error fugiat id rerum facilis quis harum nobis reiciendis blanditiis voluptatem officia quidem, quasi quos repellat. Facilis, dolorem!</p>
+        <div className="bg-blue-500/80  fixed m-5 ">
+              <div className="text-center center pt-70 pb-65">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo, quo atque id aliquam recusandae harum, ipsum iure quaerat velit delectus pariatur deserunt, rerum natus nihil maiores? Aspernatur doloribus in fugit?</p>
+              </div>
+            </div>
 
         </div>
 
